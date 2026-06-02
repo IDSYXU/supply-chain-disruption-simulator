@@ -1,0 +1,5 @@
+id,name,target,base_delay_days,direct_cost_multiplier,description
+port-closure,Port closure,Singapore Port Hub,16,0.20,Capacity shock at the Singapore consolidation hub.
+chip-shortage,Semiconductor shortage,Taiwan chip supplier,21,0.34,Chip supply tightens and reduces assembly throughput.
+fx-shock,FX and freight shock,Vietnam Malaysia Singapore,8,0.42,Regional currency and freight shock increases landed cost.
+factory-outage,Assembly outage,Hai Phong Assembly,18,0.27,Temporary production outage exposes site concentration.

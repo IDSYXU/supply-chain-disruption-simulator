@@ -1,0 +1,9 @@
+id,name,role,region,tier,capacity,cost_index,lead_time_days,risk_score,inventory_days
+S1,Shenzhen Components,Electronics supplier,China,2,88,0.92,18,68,14
+S2,Kaohsiung Semiconductors,Chip supplier,Taiwan,2,76,1.15,24,74,10
+S3,Busan Precision,Machined parts,South Korea,2,83,1.02,20,52,16
+M1,Hai Phong Assembly,Final assembly,Vietnam,1,91,0.86,12,56,9
+M2,Penang Assembly,Final assembly,Malaysia,1,84,0.94,14,49,11
+P1,Singapore Port Hub,Port and consolidation,Singapore,0,93,1.08,8,46,6
+D1,Rotterdam DC,EU distribution,Netherlands,0,87,1.20,11,39,18
+D2,Dallas DC,US distribution,United States,0,89,1.18,10,42,17

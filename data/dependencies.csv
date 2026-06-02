@@ -1,0 +1,9 @@
+source,target,dependency_share,transit_days
+S1,M1,0.42,5
+S2,M1,0.36,7
+S2,M2,0.30,6
+S3,M2,0.44,5
+M1,P1,0.56,4
+M2,P1,0.44,4
+P1,D1,0.47,22
+P1,D2,0.53,19
